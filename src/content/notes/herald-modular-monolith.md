@@ -10,7 +10,7 @@ takeaways:
   - "Save a change and the message about it in one transaction, and make consumers safe to receive it twice."
   - "Run a spike before trusting a framework with your design: it can change the decision you wrote down."
   - "Choose how messages travel with your tests in mind: routing that tests cannot run is routing nobody checks."
-draft: true
+draft: false
 ---
 
 ## The problem
