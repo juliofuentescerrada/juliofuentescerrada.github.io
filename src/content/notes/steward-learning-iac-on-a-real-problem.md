@@ -10,7 +10,7 @@ takeaways:
   - "Write the ownership boundary as a table, and make sure no resource is declared by two states."
   - "Keep whatever stores the state outside the state it stores, and outside anything a destroy can reach."
   - "Make cost a design input: deploy what has no fixed cost, and switch the rest on when a consumer needs it."
-draft: true
+draft: false
 ---
 
 ## The problem
